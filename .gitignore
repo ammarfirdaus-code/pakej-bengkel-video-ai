@@ -1,0 +1,7 @@
+node_modules/
+ENJIN-VIDEO/keluar/
+01_RAW/
+03_KATEGORI/
+04_SIAP/*.mp4
+.env
+*.wav

@@ -1,0 +1,14 @@
+{
+  "name": "enjin-video-bilik-gerakan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enjin video HTML + GSAP: render bingkai demi bingkai ke MP4 9:16 (Bengkel Video AI DPPN Perak)",
+  "scripts": {
+    "ujian": "node render.js templat/kinetik-ujian",
+    "pegun": "node render.js templat/kinetik-ujian --pegun 1,2.5,4"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "playwright": "^1.48.0"
+  }
+}

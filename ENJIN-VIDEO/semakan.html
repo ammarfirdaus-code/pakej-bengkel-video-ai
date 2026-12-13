@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halaman Semakan Video</title>
+<style>
+  :root { --ungu:#5B2DFF; --pink:#FF4D88; --gelap:#1A1A2E; --kelabu:#6b6b80; --garis:#e4e1f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter, system-ui, sans-serif; background:#f7f6fb; color:var(--gelap); }
+  header { padding:14px 22px; background:#fff; border-bottom:1px solid var(--garis); display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0; font-family:Montserrat, Inter, sans-serif; }
+  header .nama { color:var(--kelabu); font-size:14px; }
+  main { display:grid; grid-template-columns:minmax(280px, 420px) 1fr; gap:22px; padding:22px; max-width:1200px; margin:0 auto; }
+  @media (max-width:800px) { main { grid-template-columns:1fr; } }
+  .kiri { background:#000; border-radius:14px; overflow:hidden; display:flex; align-items:center; justify-content:center; min-height:300px; }
+  video { width:100%; max-height:80vh; display:block; background:#000; }
+  .kosong { color:#bbb; padding:30px; text-align:center; font-size:14px; line-height:1.6; }
+  .kanan { background:#fff; border:1px solid var(--garis); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:12px; }
+  .masa { font-size:28px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--ungu); }
+  textarea { width:100%; min-height:70px; padding:10px; border:1px solid var(--garis); border-radius:10px; font:inherit; resize:vertical; }
+  .baris { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  button, label.btn { border:0; border-radius:10px; padding:10px 14px; font:inherit; font-weight:600; cursor:pointer; background:#efeafe; color:var(--ungu); }
+  button.utama { background:var(--ungu); color:#fff; }
+  button.salin { background:var(--pink); color:#fff; }
+  input[type=file] { display:none; }
+  ol { margin:0; padding-left:0; list-style:none; display:flex; flex-direction:column; gap:8px; max-height:45vh; overflow:auto; }
+  li { border:1px solid var(--garis); border-radius:10px; padding:8px 10px; display:flex; gap:10px; align-items:flex-start; }
+  li .t { font-weight:700; color:var(--ungu); cursor:pointer; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  li .isi { flex:1; font-size:14px; line-height:1.45; }
+  li button { padding:2px 8px; background:none; color:var(--kelabu); }
+  .tip { font-size:13px; color:var(--kelabu); line-height:1.5; }
+  .status { font-size:13px; color:#1a8a4a; min-height:18px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Halaman Semakan Video</h1>
+  <span class="nama" id="namaFail">Belum ada video</span>
+  <label class="btn" for="pilih">Pilih video (MP4)</label>
+  <input type="file" id="pilih" accept="video/*">
+</header>
+<main>
+  <div class="kiri" id="kiri">
+    <div class="kosong" id="kosong">Tekan <b>Pilih video</b> dan buka draf dari folder <b>ENJIN-VIDEO/keluar</b> atau <b>04_SIAP</b>.<br>Boleh juga seret fail MP4 ke sini.</div>
+    <video id="vid" controls playsinline hidden></video>
+  </div>
+  <section class="kanan">
+    <div class="baris"><span class="masa" id="masa">0:00.0</span>
+      <button id="balik">−1 s</button><button id="depan">+1 s</button><button id="perlahan">0.5x</button></div>
+    <textarea id="nota" placeholder="Pause pada saat yang salah, tulis apa nak dibetulkan. Contoh: logo masuk terlalu cepat, tak sempat baca."></textarea>
+    <div class="baris">
+      <button class="utama" id="tambah">Tambah nota pada masa ini</button>
+      <button class="salin" id="salin">Salin Semua Nota</button>
+      <button id="padam">Kosongkan</button>
+    </div>
+    <div class="status" id="status"></div>
+    <ol id="senarai"></ol>
+    <p class="tip">Cara guna: tonton, pause, tulis satu nota satu perkara, tekan Tambah (atau Ctrl+Enter). Bila siap, tekan <b>Salin Semua Nota</b> dan tampal kepada Claude Code. Klik masa dalam senarai untuk lompat ke saat itu.</p>
+  </section>
+</main>
+<script>
+const vid = document.getElementById('vid'), nota = document.getElementById('nota');
+const senarai = document.getElementById('senarai'), statusEl = document.getElementById('status');
+let namaVideo = '', notes = [];
+const fmt = (s) => { const m = Math.floor(s / 60); return m + ':' + (s % 60).toFixed(1).padStart(4, '0'); };
+const kunci = () => 'semakan:' + namaVideo;
+function simpan() { try { localStorage.setItem(kunci(), JSON.stringify(notes)); } catch (e) {} }
+function muat() { try { notes = JSON.parse(localStorage.getItem(kunci()) || '[]'); } catch (e) { notes = []; } lukis(); }
+function lukis() {
+  senarai.innerHTML = '';
+  notes.sort((a, b) => a.t - b.t).forEach((n, i) => {
+    const li = document.createElement('li');
+    const t = document.createElement('span'); t.className = 't'; t.textContent = fmt(n.t); t.onclick = () => { vid.currentTime = n.t; };
+    const isi = document.createElement('span'); isi.className = 'isi'; isi.textContent = n.teks;
+    const x = document.createElement('button'); x.textContent = '✕'; x.title = 'Buang nota'; x.onclick = () => { notes.splice(i, 1); simpan(); lukis(); };
+    li.append(t, isi, x); senarai.append(li);
+  });
+}
+function bukaFail(f) {
+  if (!f) return;
+  namaVideo = f.name; document.getElementById('namaFail').textContent = f.name;
+  vid.src = URL.createObjectURL(f); vid.hidden = false; document.getElementById('kosong').hidden = true;
+  muat();
+}
+document.getElementById('pilih').onchange = (e) => bukaFail(e.target.files[0]);
+const kiri = document.getElementById('kiri');
+kiri.ondragover = (e) => e.preventDefault();
+kiri.ondrop = (e) => { e.preventDefault(); bukaFail(e.dataTransfer.files[0]); };
+vid.ontimeupdate = () => { document.getElementById('masa').textContent = fmt(vid.currentTime); };
+document.getElementById('balik').onclick = () => { vid.currentTime = Math.max(0, vid.currentTime - 1); };
+document.getElementById('depan').onclick = () => { vid.currentTime += 1; };
+document.getElementById('perlahan').onclick = (e) => { vid.playbackRate = vid.playbackRate === 1 ? 0.5 : 1; e.target.textContent = vid.playbackRate === 1 ? '0.5x' : '1x'; };
+function tambah() {
+  const teks = nota.value.trim(); if (!teks || !namaVideo) return;
+  notes.push({ t: +vid.currentTime.toFixed(1), teks }); nota.value = ''; simpan(); lukis(); vid.pause();
+}
+document.getElementById('tambah').onclick = tambah;
+nota.onkeydown = (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) tambah(); };
+nota.onfocus = () => vid.pause();
+document.getElementById('salin').onclick = async () => {
+  if (!notes.length) { statusEl.textContent = 'Belum ada nota.'; return; }
+  const teks = 'Nota semakan untuk ' + namaVideo + ':\n' +
+    notes.map((n) => fmt(n.t) + ' · ' + n.teks).join('\n') +
+    '\n\nBetulkan setiap nota, ubah yang disebut sahaja, tunjuk gambar pegun sebelum dan selepas. Jangan render penuh lagi.';
+  try { await navigator.clipboard.writeText(teks); statusEl.textContent = 'Disalin. Tampal kepada Claude Code.'; }
+  catch (e) { nota.value = teks; nota.select(); statusEl.textContent = 'Tekan Ctrl+C untuk salin teks dalam kotak.'; }
+};
+document.getElementById('padam').onclick = () => { if (confirm('Kosongkan semua nota video ini?')) { notes = []; simpan(); lukis(); } };
+</script>
+</body>
+</html>
