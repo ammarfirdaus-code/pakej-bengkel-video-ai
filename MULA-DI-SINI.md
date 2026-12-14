@@ -17,10 +17,10 @@ Baca `00_PASANG/BACA-DULU_Muat-Turun.md`. Ringkasnya:
 1. Salin folder pakej ini ke laptop (contoh `Documents/Bilik-Gerakan`). Jangan kerja terus dalam folder Drive yang sedang sync.
    Enjin, skill dan arahan agent juga ada dalam repo GitHub `pakej-bengkel-video-ai` (rakaman raw tidak masuk repo; ambil dari Drive).
 2. App desktop Claude, tab **Code**, pilih folder ini. Claude baca `CLAUDE.md` sendiri.
-3. Taip: **"Pasang semua skill dalam folder SKILLS ke .claude/skills."** Tutup dan buka semula sesi Code.
-4. Taip: **"Baca CLAUDE.md dan INDEKS-KLIP. Terangkan isi folder ni dalam 5 baris."**
+3. Skill **sudah siap dipasang** dalam `.claude/skills/` (6 skill). Tak perlu pasang sendiri.
+4. Taip: **"Senaraikan skill yang kau ada dan terangkan isi folder ni dalam 5 baris."**
 
-Siap bila: Claude boleh sebut 5 skill dan bilangan klip (39).
+Siap bila: Claude boleh sebut 6 skill (termasuk `video-motion-kempen`). Kalau Claude kata tiada skill, taip: "Salin semua folder dalam SKILLS ke .claude/skills", kemudian tutup dan buka semula sesi Code.
 
 ## Langkah 3: Uji enjin (video 5 saat)
 Taip: **"Dalam ENJIN-VIDEO, render templat kinetik-ujian. Tunjuk fail MP4."**
@@ -29,6 +29,8 @@ Siap bila: `ENJIN-VIDEO/keluar/kinetik-ujian_9x16.mp4` boleh dimainkan di telefo
 
 ## Langkah 4: Buat video (dua use case)
 ### 4A. Motion graphic dari kosong (BINA)
+Skill: `video-motion-kempen`. Cara paling mudah, taip: **"Guna skill video-motion-kempen. Saya nak buat video pengumuman program."** Claude akan bawa anda langkah demi langkah. Jadual di bawah untuk kalau nak buat satu-satu.
+
 Brief + DNA > Ikut rujukan > Nada & beat > Akhir CTA (formula BINA). Langkah kerja: DNA jenama > Rujukan gerakan > Sampel 5 saat > Komen ikut masa > Skrip + storyboard > Render draf > Halaman semakan > Suara & muzik > Render penuh > Tonton 2 kali dan simpan.
 
 | Langkah | Taip |
@@ -38,7 +40,7 @@ Brief + DNA > Ikut rujukan > Nada & beat > Akhir CTA (formula BINA). Langkah ker
 | Brief dan storyboard | "Saya nak video 15 saat promo [program] di [tempat], [tarikh]. Tanya saya 6 soalan brief, kemudian tunjuk storyboard jadual Masa, Visual, Teks skrin." |
 | Suara latar, pilihan A: ElevenLabs | "Tulis skrip VO ikut babak. Jana suara BM guna ElevenLabs, simpan sebagai vo.mp3 dalam folder templat." |
 | Suara latar, pilihan B: Gemini TTS | Percuma: aistudio.google.com > Generate speech > tampal skrip > pilih suara > muat turun, simpan sebagai vo.wav dalam folder templat. Atau: "Jana suara BM guna Gemini TTS dengan GEMINI_API_KEY dalam .env, simpan sebagai vo.wav." |
-| Bina | "Salin templat kinetik-ujian jadi templat/[nama]. Bina ikut storyboard. Guna warna dan logo dalam 05_ASET." |
+| Bina | "Salin templat pengumuman-program jadi templat/[nama]. Bina ikut storyboard. Guna warna dan logo dalam 05_ASET." |
 | Pegun | "Tunjuk gambar pegun pada saat 1, 4, 8 dan 12." |
 | Draf + semakan | "Render draf." Kemudian buka `ENJIN-VIDEO/semakan.html` dalam Chrome, pilih MP4, tulis nota ikut masa, **Salin Semua Nota**, tampal kepada Claude. |
 | Render | "Render penuh dan salin ke 04_SIAP." |
@@ -82,7 +84,7 @@ Sambung Zernio dan Apify, kemudian tambah baris Zernio pada agent (rujuk bahagia
 - `03_KATEGORI/` salinan klip ikut 6 kategori. `INDEKS-KLIP.xlsx` senarai induk.
 - `04_SIAP/` video siap dan caption. Ada 2 contoh gaya Syed Saddiq.
 - `05_ASET/` logo, font, muzik. `06_DATA/` analisis medsos, kajian content, templat jadual kempen. `07_LAPORAN/` laporan agent.
-- `CLAUDE.md` otak agent. `SKILLS/` 5 skill. `AGENT-BERJADUAL.md` 3 prompt agent.
+- `CLAUDE.md` otak agent. `.claude/skills/` 6 skill siap pasang (sandaran dalam `SKILLS/`). `AGENT-BERJADUAL.md` 3 prompt agent.
 - `KAD-LANGKAH_BankPrompt.pdf` kad langkah setiap modul dan bank prompt.
 
 ## Ingat

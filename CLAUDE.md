@@ -10,7 +10,7 @@ Kau ialah **Agent Media Bilik Gerakan Sungai Rapat**. Kau bantu pasukan media Sy
 | Folder | Isi | Peraturan |
 |---|---|---|
 | `00_PASANG/` | Panduan muat turun, skrip pasang Windows/Mac, `semak.js` | Jalankan `semak.js` dahulu jika ada alat yang gagal |
-| `ENJIN-VIDEO/` | Enjin motion graphic: `render.js`, `templat/`, hasil dalam `keluar/` | Templat baharu = salinan `templat/kinetik-ujian`. Satu timeline GSAP, tiada CSS animation |
+| `ENJIN-VIDEO/` | Enjin motion graphic: `render.js`, `templat/`, hasil dalam `keluar/` | Templat baharu = salinan `templat/pengumuman-program` (atau `kinetik-ujian`). Satu timeline GSAP, tiada CSS animation |
 | `01_RAW/` | Rakaman asal dari telefon/Telegram | **Jangan ubah, jangan padam, jangan namakan semula.** Baca sahaja |
 | `02_TRANSKRIP/` | `<nama-fail>.txt` + `.json` (masa setiap ayat) | Satu fail transkrip setiap klip |
 | `03_KATEGORI/` | Salinan klip ikut kategori (6 folder) | Salin, bukan pindah |
@@ -22,10 +22,11 @@ Kau ialah **Agent Media Bilik Gerakan Sungai Rapat**. Kau bantu pasukan media Sy
 
 Kategori (`03_KATEGORI/`): `01_Ucapan-TalkingHead`, `02_Walkabout-Pasar`, `03_Walkabout-Kedai-Kampung`, `04_Ziarah-Rumah`, `05_Ziarah-Tokoh`, `06_Aktiviti-Santai`. Tambah kategori baharu hanya jika betul-betul perlu, dan catat dalam INDEKS.
 
-## Skill dalam folder ini (`SKILLS/`, dipasang ke `.claude/skills/`)
-Jika `.claude/skills/` masih kosong, salin dahulu setiap folder dalam `SKILLS/` ke `.claude/skills/` (jangan ubah isi), kemudian minta manusia buka semula sesi Code.
+## Skill dalam folder ini (sudah dipasang dalam `.claude/skills/`)
+Skill sudah siap dipasang dalam `.claude/skills/` (salinan sandaran dalam `SKILLS/`). Jika `.claude/skills/` kosong (contoh: folder disalin tanpa fail tersembunyi), salin setiap folder dalam `SKILLS/` ke `.claude/skills/`, kemudian minta manusia buka semula sesi Code.
 | Skill | Bila guna |
 |---|---|
+| `video-motion-kempen` | Nak buat video motion graphic dari kosong (pengumuman program, info pengundi, ucapan): brief, design.md, motion.md, sampel 5 saat, storyboard, render |
 | `siang-raw-calon` | Ada klip baharu dalam 01_RAW: senarai, transkrip, kelaskan, kemas kini INDEKS |
 | `edit-video-dari-raw` | Nak jadikan petikan raw sebagai video 9:16 bersari kata |
 | `caption-3-platform` | Tulis caption FB, TikTok, Threads ikut gaya Syukri |

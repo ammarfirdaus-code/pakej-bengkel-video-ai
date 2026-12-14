@@ -13,8 +13,8 @@ Pakej peserta Bengkel Video AI (15 dan 16 Dis 2026, Muar). Enjin video, skill, a
 | Folder / fail | Untuk apa |
 |---|---|
 | `00_PASANG/` | Panduan muat turun, skrip pasang Windows dan Mac, `semak.js` |
-| `ENJIN-VIDEO/` | Enjin motion graphic (HTML + GSAP ke MP4), templat ujian, `semakan.html` |
-| `SKILLS/` | 5 skill: siang-raw-calon, edit-video-dari-raw, caption-3-platform, analisa-medsos-calon, gaya-syed-saddiq |
+| `ENJIN-VIDEO/` | Enjin motion graphic (HTML + GSAP ke MP4), templat `kinetik-ujian` (5 s) dan `pengumuman-program` (15 s, 5 babak), `semakan.html` |
+| `.claude/skills/` | 6 skill **siap dipasang**: video-motion-kempen, siang-raw-calon, edit-video-dari-raw, caption-3-platform, analisa-medsos-calon, gaya-syed-saddiq (sandaran dalam `SKILLS/`) |
 | `CLAUDE.md` | Arahan tetap agent media bilik gerakan |
 | `AGENT-BERJADUAL.md` | 3 prompt agent berjadual |
 | `05_ASET/` | Logo, font, muzik, `design.md`, `motion.md` (dibina dalam Modul 2) |

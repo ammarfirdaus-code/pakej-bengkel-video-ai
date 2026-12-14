@@ -19,3 +19,9 @@ Enjin motion graphic pasukan: HTML + GSAP dirender bingkai demi bingkai jadi MP4
 
 ## Peraturan
 Tiada CSS animation, tiada `Date`, tiada `Math.random` (supaya setiap render sama). Label "Dijana AI" jika visual atau suara dijana AI.
+
+## Templat yang ada
+| Templat | Panjang | Untuk |
+|---|---|---|
+| `kinetik-ujian` | 5 s | Uji enjin hidup (Modul 1) |
+| `pengumuman-program` | 15 s, 5 babak | Asas video motion kempen: hook, bila, di mana, isi, logo + ajakan. Guna skill `video-motion-kempen` |
