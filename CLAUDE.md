@@ -31,6 +31,7 @@ Jika `.claude/skills/` masih kosong, salin dahulu setiap folder dalam `SKILLS/` 
 | `caption-3-platform` | Tulis caption FB, TikTok, Threads ikut gaya Syukri |
 | `analisa-medsos-calon` | Semak prestasi FB/TikTok calon atau page lain (data awam) |
 | `gaya-syed-saddiq` | Tulis semula kapsyen/skrip ikut formula gaya Syed Saddiq (hook, PELURU, VLOG JUJUR) |
+| `format-viral-dunia` | Sebelum rakam: pilih format viral dunia (jalan kaki, belakang tabir), buat senarai shot + 3 versi hook |
 
 ## Sebelum kerja pertama
 Jika `ENJIN-VIDEO/node_modules` tiada atau arahan `ffmpeg` gagal: beritahu manusia untuk ikut `00_PASANG/BACA-DULU_Muat-Turun.md`, atau (dengan izin) jalankan skrip pasang yang sepadan dan `node 00_PASANG/semak.js`. Video motion graphic dibina dalam `ENJIN-VIDEO` (baca `ENJIN-VIDEO/BACA-SAYA.md`), hasil yang lulus disalin ke `04_SIAP`.
