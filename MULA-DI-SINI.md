@@ -17,10 +17,10 @@ Baca `00_PASANG/BACA-DULU_Muat-Turun.md`. Ringkasnya:
 1. Salin folder pakej ini ke laptop (contoh `Documents/Bilik-Gerakan`). Jangan kerja terus dalam folder Drive yang sedang sync.
    Enjin, skill dan arahan agent juga ada dalam repo GitHub `pakej-bengkel-video-ai` (rakaman raw tidak masuk repo; ambil dari Drive).
 2. App desktop Claude, tab **Code**, pilih folder ini. Claude baca `CLAUDE.md` sendiri.
-3. Skill **sudah siap dipasang** dalam `.claude/skills/` (6 skill). Tak perlu pasang sendiri.
+3. Skill **sudah siap dipasang** dalam `.claude/skills/` (7 skill). Tak perlu pasang sendiri.
 4. Taip: **"Senaraikan skill yang kau ada dan terangkan isi folder ni dalam 5 baris."**
 
-Siap bila: Claude boleh sebut 6 skill (termasuk `video-motion-kempen`). Kalau Claude kata tiada skill, taip: "Salin semua folder dalam SKILLS ke .claude/skills", kemudian tutup dan buka semula sesi Code.
+Siap bila: Claude boleh sebut 7 skill (termasuk `video-motion-kempen` dan `semak-video`). Kalau Claude kata tiada skill, taip: "Salin semua folder dalam SKILLS ke .claude/skills", kemudian tutup dan buka semula sesi Code.
 
 ## Langkah 3: Uji enjin (video 5 saat)
 Taip: **"Dalam ENJIN-VIDEO, render templat kinetik-ujian. Tunjuk fail MP4."**
@@ -66,7 +66,7 @@ Agent ialah kerja Langkah 4 dan 5 yang dijadualkan. Buat selepas kerja manual be
 |---|---|---|
 | **J** | Jawatan | Buka `CLAUDE.md`. Tukar nama pasukan, tokoh, kawasan dan larangan ikut kawasan sendiri |
 | **A** | Alat | Semak apa yang agent perlukan: folder ini, enjin, Drive, Claude in Chrome (Hari 2: Zernio, Apify) |
-| **S** | Skill | Pastikan 5 skill terpasang. Tambah skill pasukan sendiri dari kerja Langkah 4 ("Jadikan cara kerja tadi satu skill") |
+| **S** | Skill | Pastikan 7 skill terpasang. Tambah skill pasukan sendiri dari kerja Langkah 4 ("Jadikan cara kerja tadi satu skill") |
 | **A** | Agenda | Jalankan Prompt 1 dalam `AGENT-BERJADUAL.md` **secara manual sekali** dengan 2 klip. Bila hasil betul, baru jadualkan 11.00 malam |
 
 Peraturan wajib: semua hasil ialah draf. Pagi esok baca `07_LAPORAN`, balas "lulus" pada yang elok, betulkan arahan untuk yang tak elok (satu perubahan satu masa).
@@ -84,7 +84,7 @@ Sambung Zernio dan Apify, kemudian tambah baris Zernio pada agent (rujuk bahagia
 - `03_KATEGORI/` salinan klip ikut 6 kategori. `INDEKS-KLIP.xlsx` senarai induk.
 - `04_SIAP/` video siap dan caption. Ada 2 contoh gaya Syed Saddiq.
 - `05_ASET/` logo, font, muzik. `06_DATA/` analisis medsos, kajian content, templat jadual kempen. `07_LAPORAN/` laporan agent.
-- `CLAUDE.md` otak agent. `.claude/skills/` 6 skill siap pasang (sandaran dalam `SKILLS/`). `AGENT-BERJADUAL.md` 3 prompt agent.
+- `CLAUDE.md` otak agent. `.claude/skills/` 7 skill siap pasang (sandaran dalam `SKILLS/`). `AGENT-BERJADUAL.md` 3 prompt agent.
 - `KAD-LANGKAH_BankPrompt.pdf` kad langkah setiap modul dan bank prompt.
 
 ## Ingat

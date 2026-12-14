@@ -27,6 +27,7 @@ Skill sudah siap dipasang dalam `.claude/skills/` (salinan sandaran dalam `SKILL
 | Skill | Bila guna |
 |---|---|
 | `video-motion-kempen` | Nak buat video motion graphic dari kosong (pengumuman program, info pengundi, ucapan): brief, design.md, motion.md, storyboard gambar dulu (lulus), baru render video |
+| `semak-video` | Draf video siap: tonton 3 pusingan, semak 8 perkara, nota ikut SEMAK, baiki selepas lulus |
 | `siang-raw-calon` | Ada klip baharu dalam 01_RAW: senarai, transkrip, kelaskan, kemas kini INDEKS |
 | `edit-video-dari-raw` | Nak jadikan petikan raw sebagai video 9:16 bersari kata |
 | `caption-3-platform` | Tulis caption FB, TikTok, Threads ikut gaya Syukri |
