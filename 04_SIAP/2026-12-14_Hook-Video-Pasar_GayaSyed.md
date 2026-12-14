@@ -1,6 +1,6 @@
 # Skrip Hook: Video Pasar (Format Jalan Kaki)
 
-**Status:** ⏳ DRAF, tunggu "lulus"
+**Status:** ✅ LULUS (14 Dis 2026), sedia untuk dirakam
 **Lokasi:** Pasar Sg Rokam (pagi) · **Durasi video:** 30–45 saat · **Hook:** 0–3 saat
 **Rujuk:** `06_DATA/2026-12-14_Senarai-Shot_Jalan-Kaki-Belakang-Tabir.md`
 
