@@ -1,13 +1,15 @@
 ---
 name: video-motion-kempen
-description: Bina video motion graphic kempen 9:16 dari kosong dalam ENJIN-VIDEO ikut jenama pasukan: brief, design.md, motion.md, sampel 5 saat, storyboard, draf, semakan, suara, render. Guna bila diminta "buat video motion", "video pengumuman", "video poster bergerak".
+description: Bina video motion graphic kempen 9:16 dari kosong dalam ENJIN-VIDEO ikut jenama pasukan: brief, design.md, motion.md, storyboard gambar dulu, kemudian draf video, semakan, suara, render. Guna bila diminta "buat video motion", "video pengumuman", "video poster bergerak".
 ---
 
 # Video Motion Kempen
 
 Untuk pemula. Terangkan setiap langkah dalam 1 hingga 2 ayat BM santai, buat satu langkah satu masa, dan tunjuk hasil (gambar atau MP4) sebelum ke langkah seterusnya.
 
-Prinsip: video jadi "nampak AI" bila tiada jenama, tiada contoh gerakan dan arahan kabur. Skill ini sentiasa bawa empat benda: **design.md** (rupa), **motion.md** (gerakan), **brief jelas** dan **komen ikut masa**.
+Peraturan utama: **gambar dulu, video kemudian.** Tiada video dirender sebelum storyboard gambar lulus.
+
+Prinsip: video jadi "nampak AI" bila tiada jenama, tiada contoh gerakan dan arahan kabur. Skill ini sentiasa bawa empat benda: **design.md** (rupa), **motion.md** (gerakan), **brief jelas** dan **storyboard gambar yang dilulus**.
 
 ## Fail yang dipakai
 | Fail | Isi |
@@ -34,19 +36,19 @@ Tanya 6 soalan, satu mesej: (1) jenis video, (2) mesej utama dalam satu ayat, (3
 - Tiada video contoh? Guna gerakan lalai dalam `templat-motion.md`.
 - Tulis `05_ASET/motion.md`.
 
-### 4. Sampel 5 saat
+### 4. Skrip + storyboard gambar (WAJIB sebelum sebarang video)
 - Salin `ENJIN-VIDEO/templat/pengumuman-program` jadi `ENJIN-VIDEO/templat/<YYYY-MM-DD_tajuk>`.
-- Bina babak 1 sahaja ikut design.md dan motion.md. Set `window.DURATION = 5` dulu.
-- Render (`node render.js templat/<nama>`), tunjuk MP4.
-- Minta komen ikut masa, satu baris satu komen ("0:02 tajuk masuk terlalu laju"). Ubah yang disebut sahaja. Ulang sampai "ok sampel".
-
-### 5. Skrip + storyboard
 - Skrip: satu ayat satu babak, setiap ayat 2 hingga 4 saat di skrin. Bentuk: Hook (babak 1, soalan atau fakta tajam) > Isi (2 hingga 4 babak) > Ajakan (babak akhir, logo kekal sekurang-kurangnya 2 saat).
-- Bina semua babak sebagai gambar pegun dahulu: `node render.js templat/<nama> --pegun 1,4,7,10,13`.
-- Tunjuk jadual: Babak | Saat | Teks skrin | Gerakan, dan gambar pegun. **Jangan render video penuh sebelum "ok storyboard".**
+- Bina SEMUA babak ikut design.md dan motion.md, tapi keluarkan **gambar pegun sahaja**, satu setiap babak: `node render.js templat/<nama> --pegun 1,4,7,10,13` (pilih saat bila babak sudah lengkap muncul).
+- Satukan gambar jadi satu grid (ffmpeg `hstack`/`tile`), tunjuk bersama jadual: Babak | Saat | Teks skrin | Gerakan | Ayat VO.
+- **Jangan render video** pada langkah ini.
+
+### 5. Betulkan storyboard sampai lulus
+Minta komen ikut babak ("Babak 2: tarikh terlalu kecil"). Ubah babak yang disebut sahaja, tunjuk gambar babak itu semula. Ulang sampai manusia balas **"ok storyboard"**. Baru ke langkah 6.
+(Pilihan: jika manusia nak rasa gerakan dulu, render sampel 5 saat babak 1 sahaja selepas storyboard lulus.)
 
 ### 6. Draf
-Render penuh 30fps ke `ENJIN-VIDEO/keluar/`. Semak sendiri sebelum tunjuk: teks dalam zon selamat (y 250 hingga 1650), saiz tulisan sekurang-kurangnya 34px, setiap teks sempat dibaca (sekurang-kurangnya 1.5 saat), tiada babak kosong.
+Selepas "ok storyboard" sahaja: render penuh 30fps ke `ENJIN-VIDEO/keluar/`. Semak sendiri sebelum tunjuk: teks dalam zon selamat (y 250 hingga 1650), saiz tulisan sekurang-kurangnya 34px, setiap teks sempat dibaca (sekurang-kurangnya 1.5 saat), tiada babak kosong.
 
 ### 7. Semakan bermasa
 Minta manusia buka `ENJIN-VIDEO/semakan.html` dalam Chrome, pilih MP4 draf, pause di saat yang salah, tulis nota, tekan **Salin Semua Nota**, tampal dalam chat. Betulkan setiap nota, ubah yang disebut sahaja, tunjuk gambar pegun sebelum dan selepas untuk setiap nota.

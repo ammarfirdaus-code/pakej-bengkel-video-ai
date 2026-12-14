@@ -26,7 +26,7 @@ Kategori (`03_KATEGORI/`): `01_Ucapan-TalkingHead`, `02_Walkabout-Pasar`, `03_Wa
 Skill sudah siap dipasang dalam `.claude/skills/` (salinan sandaran dalam `SKILLS/`). Jika `.claude/skills/` kosong (contoh: folder disalin tanpa fail tersembunyi), salin setiap folder dalam `SKILLS/` ke `.claude/skills/`, kemudian minta manusia buka semula sesi Code.
 | Skill | Bila guna |
 |---|---|
-| `video-motion-kempen` | Nak buat video motion graphic dari kosong (pengumuman program, info pengundi, ucapan): brief, design.md, motion.md, sampel 5 saat, storyboard, render |
+| `video-motion-kempen` | Nak buat video motion graphic dari kosong (pengumuman program, info pengundi, ucapan): brief, design.md, motion.md, storyboard gambar dulu (lulus), baru render video |
 | `siang-raw-calon` | Ada klip baharu dalam 01_RAW: senarai, transkrip, kelaskan, kemas kini INDEKS |
 | `edit-video-dari-raw` | Nak jadikan petikan raw sebagai video 9:16 bersari kata |
 | `caption-3-platform` | Tulis caption FB, TikTok, Threads ikut gaya Syukri |

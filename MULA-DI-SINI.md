@@ -31,7 +31,7 @@ Siap bila: `ENJIN-VIDEO/keluar/kinetik-ujian_9x16.mp4` boleh dimainkan di telefo
 ### 4A. Motion graphic dari kosong (BINA)
 Skill: `video-motion-kempen`. Cara paling mudah, taip: **"Guna skill video-motion-kempen. Saya nak buat video pengumuman program."** Claude akan bawa anda langkah demi langkah. Jadual di bawah untuk kalau nak buat satu-satu.
 
-Brief + DNA > Ikut rujukan > Nada & beat > Akhir CTA (formula BINA). Langkah kerja: DNA jenama > Rujukan gerakan > Sampel 5 saat > Komen ikut masa > Skrip + storyboard > Render draf > Halaman semakan > Suara & muzik > Render penuh > Tonton 2 kali dan simpan.
+Brief + DNA > Ikut rujukan > Nada & beat > Akhir CTA (formula BINA). Langkah kerja: DNA jenama > Rujukan gerakan > Skrip + storyboard GAMBAR > Lulus storyboard > Render draf > Halaman semakan > Suara & muzik > Render penuh > Tonton 2 kali dan simpan.
 
 | Langkah | Taip |
 |---|---|
