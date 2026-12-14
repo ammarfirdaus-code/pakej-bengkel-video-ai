@@ -1,0 +1,4 @@
+# DRAF auto-transkrip (whisper small) - perlu semak manusia, dialek Perak banyak salah dengar
+[0-2] Ya Sampira
+[2-4] Kalau zakat tadi ya Sampira ada
+[4-6] Ya Sampira ada

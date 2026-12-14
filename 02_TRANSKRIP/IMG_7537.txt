@@ -1,0 +1,28 @@
+# DRAF auto-transkrip (whisper small) - perlu semak manusia, dialek Perak banyak salah dengar
+[0-2] Rumah Pahaya kena banjir ya?
+[2-3] Banjir.
+[3-4] Oh.
+[4-6] Oh, di jalan tu lah.
+[6-8] Nak bagi Hari Malaysia.
+[8-9] Bagaimana?
+[9-10] Bagaimana?
+[10-11] Sama Hari Malaysia.
+[11-12] Bagaimana?
+[12-13] Bagaimana?
+[13-15] Oh, memang ada di sini kan?
+[15-16] Tapi.
+[16-17] Ah.
+[17-19] Baru main sini ya?
+[19-20] Kebetulan banjir bula.
+[20-21] Ah, banjir.
+[21-22] Bagaimana?
+[22-23] Bagaimana?
+[23-24] Bagaimana?
+[24-25] Bagaimana?
+[25-26] Bagaimana?
+[26-27] Bagaimana?
+[27-28] Bagaimana?
+[28-29] Bagaimana?
+[29-31] Pakawah lah yang menyebabkan
+[31-33] Alhamdulillah, siap, siap
+[33-35] Nggak bagi

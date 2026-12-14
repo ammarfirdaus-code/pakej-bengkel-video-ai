@@ -1,0 +1,5 @@
+# DRAF auto-transkrip (whisper small) - perlu semak manusia, dialek Perak banyak salah dengar
+[0-3] Kami tak boleh tinggalkan balai tengah-tengah.
+[3-5] Tapi aku tak ada sebaiklah.
+[5-8] Kami tak boleh tinggalkan balai tengah-tengah.
+[8-10] Kamu tak boleh tinggalkan balai tengah-tengah.

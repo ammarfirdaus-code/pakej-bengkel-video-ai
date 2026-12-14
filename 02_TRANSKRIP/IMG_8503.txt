@@ -1,0 +1,6 @@
+# DRAF auto-transkrip (whisper small) - perlu semak manusia, dialek Perak banyak salah dengar
+[0-2] ada?
+[2-4] ada perempuan
+[4-6] ada kakak
+[6-8] ada kakak di rumah
+[8-10] ada kakak apa?

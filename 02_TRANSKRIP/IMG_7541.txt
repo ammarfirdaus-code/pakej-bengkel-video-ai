@@ -1,0 +1,34 @@
+# DRAF auto-transkrip (whisper small) - perlu semak manusia, dialek Perak banyak salah dengar
+[0-2] Haga siapa ya?
+[2-4] Assalamualaikum
+[4-6] Assalam dulu
+[6-8] Nak pagi hari Malaysia
+[8-10] Selamat hari Malaysia
+[10-12] Selamat hari Malaysia
+[12-19] Adi Hawa
+[19-26] Adi Hawa
+[26-28] Boleh kenaik kenaik kamu
+[28-30] Kau jauh
+[30-32] Kamu kecil dulu lah
+[34-36] Awak kat sini kan
+[36-38] Kamu karuki kan
+[38-43] dia kena kawal tu satu paya ya
+[43-50] SK semua ka
+[50-54] ramai rauh
+[54-56] ah dua belakang
+[56-58] ui ramai
+[58-60] suara bersedap
+[60-62] satu langkah la over la over
+[62-64] la over
+[64-70] Assalamualaikum
+[70-72] kena kaya sayang
+[72-76] nak bagi belirah
+[76-78] nak bubur sini boleh
+[78-80] alhamdulillah
+[80-82] ok kita
+[82-86] selamat hari Malaysia
+[127-129] Ini Allah Allah
+[131-134] Ini Mahir
+[134-136] Bukan 5 PENTROL
+[136-140] 5T
+[141-144] Jumpa jumpa

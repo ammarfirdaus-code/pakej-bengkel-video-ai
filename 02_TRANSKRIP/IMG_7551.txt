@@ -1,0 +1,22 @@
+# DRAF auto-transkrip (whisper small) - perlu semak manusia, dialek Perak banyak salah dengar
+[0-2] Cililah beri bayi nombor-nombor dua-dua hari
+[4-7] Kalau ujian rumput basah tak?
+[7-9] Ya lah tak jahala ya
+[9-11] Ini buat ulang mana?
+[11-13] Ini apa?
+[13-15] Umar saya ada
+[15-17] Saya nana memang nana
+[17-19] Buat ini juga
+[19-21] Baca pucu ubi kan?
+[21-23] Masa lemak
+[23-25] Masa lemak
+[25-27] Masa lemak
+[27-29] Tengok tu, putih-putih
+[29-31] Eh, baby
+[31-33] Nama baby ya?
+[33-35] Ah, baby
+[35-37] Itu baby, baby oyan
+[41-43] Tak boleh tengok lagi
+[43-45] Mua depannya ada orang lagi
+[45-47] Ada orang ya?
+[47-49] Ajar
