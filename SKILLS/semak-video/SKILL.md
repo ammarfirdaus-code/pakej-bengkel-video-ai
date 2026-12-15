@@ -29,7 +29,7 @@ Tujuan: tukar rasa "macam tak kena" jadi nota yang tepat, kemudian baiki yang di
 | 3 | Gerakan | Setiap gerakan ada sebab? Atau semua bergerak supaya nampak sibuk? |
 | 4 | Peralihan | Sesuai dengan aliran? Potongan bersih sebenarnya sudah cukup? |
 | 5 | Bingkai | Subjek jelas dan cukup besar? Muka atau tangan terpotong? Dalam zon selamat (y 250–1650)? |
-| 6 | Rupa | Warna, fon dan gaya sama dari awal ke akhir? Ikut `05_ASET/design.md`? |
+| 6 | Rupa | Warna, fon dan gaya sama dari awal ke akhir? Ikut `05_ASET/BRAND.md` (video Syukri, jika ada) atau `05_ASET/design.md`? Logo, end card dan larangan BRAND.md dipatuhi? |
 | 7 | Bunyi | Suara jelas? Muzik turun bila orang bercakap? Kesan bunyi berlebihan? |
 | 8 | Fokus | Satu perkara utama pada satu masa? Teks, muka dan grafik berebut perhatian? |
 

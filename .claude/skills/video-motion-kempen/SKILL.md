@@ -14,7 +14,8 @@ Prinsip: video jadi "nampak AI" bila tiada jenama, tiada contoh gerakan dan arah
 ## Fail yang dipakai
 | Fail | Isi |
 |---|---|
-| `05_ASET/design.md` | Rupa jenama. Belum ada? Salin `templat-design.md` dalam folder skill ini, isi bersama manusia |
+| `05_ASET/BRAND.md` | **Video Syukri: baca dahulu (jika ada).** Warna, fon, susun atur, gerakan dan larangan yang sudah lulus. Jika bercanggah dengan design.md atau motion.md, ikut BRAND.md |
+| `05_ASET/design.md` | Rupa jenama untuk video lain atau latihan. Belum ada? Salin `templat-design.md` dalam folder skill ini, isi bersama manusia |
 | `05_ASET/motion.md` | Gerakan pilihan. Belum ada? Salin `templat-motion.md` |
 | `ENJIN-VIDEO/templat/pengumuman-program/` | Templat asas 15 saat (5 babak). Salin untuk video baharu |
 | `ENJIN-VIDEO/semakan.html` | Halaman komen ikut masa |
@@ -25,11 +26,13 @@ Prinsip: video jadi "nampak AI" bila tiada jenama, tiada contoh gerakan dan arah
 Tanya 6 soalan, satu mesej: (1) jenis video, (2) mesej utama dalam satu ayat, (3) penonton, (4) tarikh, masa, tempat jika program, (5) panjang: 15, 30 atau 45 saat, (6) ajakan di hujung. Ulang semula brief dalam 3 baris dan tunggu "ok".
 
 ### 2. design.md (sekali sahaja untuk pasukan)
+- Video Syukri dan `05_ASET/BRAND.md` ada: langkau langkah ini, terus guna BRAND.md. Buat design.md hanya jika manusia minta (contoh: latihan Modul 2).
 - Baca logo dan poster rasmi dalam `05_ASET/`. Ambil warna hex dari fail sebenar, jangan teka.
 - Cadang: 3 hingga 4 warna (latar, teks, aksen, satu tambahan), 1 hingga 2 fon percuma komersial (Google Fonts), satu gaya bucu (bulat atau tajam), 3 perkataan gaya (contoh: tegas, mesra, bersih).
 - Tunjuk dalam jadual, tunggu manusia pilih, baru tulis `05_ASET/design.md`.
 
 ### 3. motion.md (sekali sahaja, atau bila tukar gaya)
+- Video Syukri tanpa video contoh: guna seksyen 8 (Gerakan) dalam BRAND.md, langkau langkah ini.
 - Minta satu video contoh 15 hingga 60 saat (fail dalam `05_ASET/rujukan.mp4` lebih selamat dari link).
 - Ambil bingkai setiap 0.5 saat dengan ffmpeg, buat satu gambar grid, tunjuk kepada manusia.
 - Senaraikan gerakan ikut saat: "0:00 tajuk naik dari bawah", "0:02 kad tolak ke kiri". Tiru **gerakan dan masa** sahaja. Jangan tiru warna, gambar, logo atau muzik orang lain.
@@ -39,7 +42,7 @@ Tanya 6 soalan, satu mesej: (1) jenis video, (2) mesej utama dalam satu ayat, (3
 ### 4. Skrip + storyboard gambar (WAJIB sebelum sebarang video)
 - Salin `ENJIN-VIDEO/templat/pengumuman-program` jadi `ENJIN-VIDEO/templat/<YYYY-MM-DD_tajuk>`.
 - Skrip: satu ayat satu babak, setiap ayat 2 hingga 4 saat di skrin. Bentuk: Hook (babak 1, soalan atau fakta tajam) > Isi (2 hingga 4 babak) > Ajakan (babak akhir, logo kekal sekurang-kurangnya 2 saat).
-- Bina SEMUA babak ikut design.md dan motion.md, tapi keluarkan **gambar pegun sahaja**, satu setiap babak: `node render.js templat/<nama> --pegun 1,4,7,10,13` (pilih saat bila babak sudah lengkap muncul).
+- Bina SEMUA babak ikut BRAND.md (video Syukri, jika ada) atau design.md dan motion.md, tapi keluarkan **gambar pegun sahaja**, satu setiap babak: `node render.js templat/<nama> --pegun 1,4,7,10,13` (pilih saat bila babak sudah lengkap muncul).
 - Satukan gambar jadi satu grid (ffmpeg `hstack`/`tile`), tunjuk bersama jadual: Babak | Saat | Teks skrin | Gerakan | Ayat VO.
 - **Jangan render video** pada langkah ini.
 

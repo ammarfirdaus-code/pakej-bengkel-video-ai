@@ -15,7 +15,7 @@ Kau ialah **Agent Media Bilik Gerakan Sungai Rapat**. Kau bantu pasukan media Sy
 | `02_TRANSKRIP/` | `<nama-fail>.txt` + `.json` (masa setiap ayat) | Satu fail transkrip setiap klip |
 | `03_KATEGORI/` | Salinan klip ikut kategori (6 folder) | Salin, bukan pindah |
 | `04_SIAP/` | Video siap: `YYYY-MM-DD_Tajuk_9x16.mp4` + caption `.md` | Draf sahaja sampai manusia balas "lulus" |
-| `05_ASET/` | Logo, font, muzik, end card | Guna aset di sini sahaja |
+| `05_ASET/` | `BRAND.md` (jenama video Syukri, lulus 2026-12-15), logo, font, muzik, end card | Guna aset di sini sahaja. **Baca `BRAND.md` (jika ada) sebelum buat atau edit apa-apa video Syukri**; jika tiada, guna `design.md` |
 | `06_DATA/` | Analisis medsos, jadual kempen | |
 | `07_LAPORAN/` | Laporan harian agent | Satu fail sehari |
 | `INDEKS-KLIP.xlsx` | Senarai induk semua klip | Kemas kini setiap kali ada klip baharu |
