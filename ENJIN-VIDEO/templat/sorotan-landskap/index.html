@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<style>
+  /* ===== TUKAR DI SINI: warna. Kanvas 1920x1080 LANDSKAP, latar telus (lapisan atas footage). =====
+     Kad video potret dalam footage: x 1218, y 40, lebar 562, tinggi 1000 (dibina oleh render-landskap.js). */
+  :root { --latar:#0E2A47; --teks:#FFFFFF; --aksen:#FFC93C; --tambah:#1FA971; }
+  html,body { margin:0; width:1920px; height:1080px; overflow:hidden; background:transparent; }
+  body { position:relative; font-family:"Inter Display","Inter","Montserrat",Arial,sans-serif; color:var(--teks); }
+  .abs { position:absolute; }
+  #gelap { left:0; top:0; width:1200px; height:1080px;
+    background:linear-gradient(90deg, rgba(14,42,71,.92) 0%, rgba(14,42,71,.75) 60%, rgba(14,42,71,0) 100%); }
+  #bingkai { left:1218px; top:40px; width:562px; height:1000px; box-sizing:border-box; border:6px solid var(--aksen); border-radius:6px; }
+  #bayang { left:1236px; top:58px; width:562px; height:1000px; box-sizing:border-box; border:3px solid var(--aksen); opacity:.55; clip-path:polygon(552px 0,562px 0,562px 1000px,0 1000px,0 990px,552px 990px); }
+  #lap { left:1218px; top:40px; width:562px; height:1000px; background:var(--aksen); transform-origin:left center; }
+  #lap2 { left:1218px; top:40px; width:562px; height:1000px; background:var(--latar); transform-origin:left center; }
+  #pepijat { left:120px; top:70px; font-size:26px; font-weight:800; letter-spacing:6px; }
+  #pepijat b { color:var(--aksen); }
+  #garis { left:120px; top:112px; width:90px; height:6px; background:var(--aksen); transform-origin:left; }
+  .label { left:120px; font-size:34px; font-weight:800; letter-spacing:5px; color:var(--aksen); }
+  .besar { left:112px; margin:0; font-weight:900; line-height:.92; letter-spacing:-2px; }
+  .besar span, .kecil span { display:block; }
+  .kecil { left:120px; margin:0; font-size:64px; font-weight:700; line-height:1.05; }
+  .babak { left:0; top:0; width:1200px; height:1080px; }
+  #kemajuan { left:0; top:1072px; width:1920px; height:8px; background:var(--aksen); transform-origin:left; }
+  /* end card */
+  #akhir { left:0; top:0; width:1920px; height:1080px; }
+  #akhirLatar { left:0; top:0; width:1920px; height:1080px; background:rgba(14,42,71,.88); }
+  #nama { left:0; width:1920px; top:330px; text-align:center; font-size:120px; font-weight:900; letter-spacing:-2px; }
+  #jawatan { left:0; width:1920px; top:490px; text-align:center; font-size:44px; font-weight:600; }
+  #hashtagW { left:0; width:1920px; top:600px; display:flex; justify-content:center; }
+  #hashtag { padding:20px 44px; border-radius:14px; background:var(--aksen); color:var(--latar); font-size:52px; font-weight:900; }
+  #handle { left:0; width:1920px; top:760px; text-align:center; font-size:40px; font-weight:700; letter-spacing:2px; }
+  #handle b { color:var(--aksen); }
+</style>
+</head>
+<body>
+<div id="gelap" class="abs"></div>
+<div id="bayang" class="abs"></div>
+<div id="bingkai" class="abs"></div>
+<div id="lap2" class="abs"></div>
+<div id="lap" class="abs"></div>
+
+<div id="pepijat" class="abs">SYUKRI <b>ALIMAR SHIDI</b></div>
+<div id="garis" class="abs"></div>
+
+<!-- ===== TUKAR DI SINI: teks setiap babak ===== -->
+<div id="b1" class="abs babak">
+  <p class="abs label" style="top:330px">SUKAN &amp; KEPEMUDAAN</p>
+  <h1 class="abs besar" style="top:390px;font-size:190px"><span>TURUN</span><span style="color:var(--aksen)">PADANG</span></h1>
+</div>
+<div id="b2" class="abs babak">
+  <h2 class="abs besar" style="top:400px;font-size:170px"><span>Mesra.</span></h2>
+  <p class="abs kecil" style="top:580px"><span>bersama komuniti</span></p>
+</div>
+<div id="b3" class="abs babak">
+  <h2 class="abs besar" style="top:400px;font-size:170px"><span>Dekat.</span></h2>
+  <p class="abs kecil" style="top:580px"><span>dengan rakyat</span></p>
+</div>
+<div id="b4" class="abs babak">
+  <h2 class="abs besar" style="top:400px;font-size:170px"><span>Dengar.</span></h2>
+  <p class="abs kecil" style="top:580px"><span>suara warga</span></p>
+</div>
+<div id="b5" class="abs babak">
+  <h2 class="abs besar" style="top:400px;font-size:170px;color:var(--aksen)"><span>Gerak</span></h2>
+  <p class="abs kecil" style="top:580px"><span>bersama-sama</span></p>
+</div>
+<div id="akhir" class="abs">
+  <div id="akhirLatar" class="abs"></div>
+  <div id="nama" class="abs">SYUKRI ALIMAR SHIDI</div>
+  <div id="jawatan" class="abs">Pengerusi Pertubuhan Muafakat Sejahtera</div>
+  <div id="hashtagW" class="abs"><div id="hashtag">#MuafakatSungaiRapat</div></div>
+  <div id="handle" class="abs">FB <b>syukrishidi</b> &nbsp;·&nbsp; TikTok <b>@syukrishidi</b></div>
+</div>
+<div id="kemajuan" class="abs"></div>
+
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+  window.DURATION = 15;
+  // Masa potongan (mesti sama dengan SEGMEN dalam render-landskap.js)
+  const potong = [2.5, 5, 7.5, 10];
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(['#b2','#b3','#b4','#b5','#akhir'], { autoAlpha: 0 });
+  gsap.set(['#lap','#lap2'], { scaleX: 0 });
+
+  // Pembuka
+  tl.from('#gelap', { x: -400, autoAlpha: 0, duration: .5, ease: 'power3.out' }, 0)
+    .from('#bayang', { x: -30, y: -30, autoAlpha: 0, duration: .5, ease: 'power3.out' }, .1)
+    .from('#bingkai', { scale: 1.06, autoAlpha: 0, duration: .45, ease: 'back.out(2)' }, .1)
+    .from('#pepijat', { y: -30, autoAlpha: 0, duration: .4 }, .2)
+    .from('#garis', { scaleX: 0, duration: .4, ease: 'power2.out' }, .35)
+    .from('#b1 .label', { x: -60, autoAlpha: 0, duration: .35 }, .15)
+    .from('#b1 .besar span', { y: 120, autoAlpha: 0, stagger: .12, duration: .45, ease: 'back.out(1.8)' }, .2)
+    .fromTo('#kemajuan', { scaleX: 0 }, { scaleX: 1, duration: 15, ease: 'none' }, 0);
+
+  // Sapuan pada setiap potongan + tukar teks
+  const babak = ['#b1','#b2','#b3','#b4','#b5'];
+  potong.forEach((t, i) => {
+    tl.set('#lap', { transformOrigin: 'left center' }, t - .25)
+      .to('#lap', { scaleX: 1, duration: .2, ease: 'power2.in' }, t - .25)
+      .set('#lap', { transformOrigin: 'right center' }, t)
+      .to('#lap', { scaleX: 0, duration: .25, ease: 'power2.out' }, t)
+      .to(babak[i], { x: -80, autoAlpha: 0, duration: .2, ease: 'power2.in' }, t - .2)
+      .set(babak[i + 1], { autoAlpha: 1 }, t)
+      .from(babak[i + 1] + ' .besar span', { x: -120, autoAlpha: 0, duration: .4, ease: 'power3.out' }, t + .02)
+      .from(babak[i + 1] + ' .kecil span', { y: 40, autoAlpha: 0, duration: .35, ease: 'power2.out' }, t + .15);
+  });
+
+  // Penutup (12.5s): kad akhir
+  tl.to('#lap2', { scaleX: 1, duration: .3, ease: 'power2.inOut' }, 12.2)
+    .to(['#b5','#gelap','#bingkai','#bayang','#pepijat','#garis'], { autoAlpha: 0, duration: .2 }, 12.4)
+    .set('#lap2', { autoAlpha: 0 }, 12.5)
+    .set('#akhir', { autoAlpha: 1 }, 12.5)
+    .from('#akhirLatar', { autoAlpha: 0, duration: .3 }, 12.5)
+    .from('#nama', { y: 60, autoAlpha: 0, duration: .45, ease: 'back.out(1.6)' }, 12.55)
+    .from('#jawatan', { y: 30, autoAlpha: 0, duration: .35 }, 12.75)
+    .from('#hashtag', { scale: .6, autoAlpha: 0, duration: .4, ease: 'back.out(2.2)' }, 12.95)
+    .from('#handle', { y: 30, autoAlpha: 0, duration: .35 }, 13.2)
+    .to('#akhir', { autoAlpha: 1, duration: .01 }, 14.99);
+
+  window.seek = (t) => { tl.seek(t, false); };
+  document.fonts.ready.then(() => { window.READY = true; });
+</script>
+</body>
+</html>
